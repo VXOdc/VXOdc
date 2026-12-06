@@ -22,7 +22,7 @@ Independent studio building **private, on-device productivity apps for the Mac**
 - **NeuroCompute** — Browser-based real-time AI vision pipeline with live webcam capture, adaptive compression, and voice output.
 - **PhysicsOne** — Deterministic 2D rigid-body physics sandbox built from scratch (`JavaScript`, `React`, `HTML5 Canvas`, SAT collision detection, semi-implicit Euler integration).
 - **SyllaStudy AI** — Student productivity & study suite (`Study AI`, `SmartNotes`, `QuizGen`, `TaskFlow`) powered by `React`, `Supabase`, and LLM APIs.
-- **ESP32 & Embedded Systems** — IoT sensor integration, BLE/Wi-Fi communication, and real-time firmware in `C/C++` & `ESP-IDF`.
+
 
 ---
 
