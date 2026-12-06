@@ -9,7 +9,7 @@ Builder in the San Francisco Bay Area working across **native macOS apps**, **AI
 Independent studio building **private, on-device productivity apps for the Mac** — native, fast, local-first, with zero accounts, analytics, or telemetry.
 
 - **Nookorgni Notch** — Native MacBook notch overlay & menu bar app (`Swift`, `SwiftUI`, `AppKit`, `macOS 14+`) with live media/timer/HUD peeks, an expandable hover panel (Music, System, Timers/Pomodoro, Notes, Tasks, in-memory Clipboard, and Shelf/AirDrop), and `nookorgni://` URL commands.
-- **Nookorgni** — Notch and menu bar companion for MacBooks with Now Playing controls, timers/stopwatch, local system stats, hover/click expansion, and launch-at-login support.
+
 
 ---
 
